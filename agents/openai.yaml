@@ -1,0 +1,13 @@
+interface:
+  display_name: 占驗派紫微斗數解盤
+  short_description: 依八步流程解讀紫微命盤，核對立太極、四化、自化與限年應期
+  default_prompt: 請用 $read-ziwei 依占驗派八步流程解讀這張命盤，列出盤面依據、可能的事件與無法確認的地方。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
